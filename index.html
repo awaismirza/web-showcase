@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Showcase</title>
+<meta name="description" content="Website templates and redesigns.">
+<style>
+  :root { --bg: #F6F5F2; --surface: #FFFFFF; --ink: #16181A; --muted: #5B5F63; --line: #E3E0DA; --accent: #0E4A55; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0F1213; --surface: #171B1D; --ink: #F2F1EE; --muted: #A3A8AB; --line: #2A3033; --accent: #7FC4CF; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; }
+  main { max-width: 1040px; margin: 0 auto; padding: 72px 20px 96px; }
+  h1 { margin: 0 0 8px; font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.02em; line-height: 1.1; }
+  .lead { margin: 0 0 40px; color: var(--muted); font-size: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card { display: flex; flex-direction: column; gap: 10px; padding: 24px; min-height: 180px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; color: inherit; text-decoration: none; transition: transform 200ms cubic-bezier(0.23,1,0.32,1), border-color 200ms ease; }
+  .card:active { transform: scale(0.98); }
+  @media (hover: hover) and (pointer: fine) { .card:hover { transform: translateY(-3px); border-color: var(--accent); } }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .tag { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .card h2 { margin: 0; font-size: 22px; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .go { margin-top: auto; font-weight: 600; color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Web Showcase</h1>
+  <p class="lead">Website templates and redesigns. Pick one to open the live demo.</p>
+  <div class="grid">
+    <a class="card" href="./mohsin-v3/">
+      <span class="tag">Chauffeur service</span>
+      <h2>ChauffeurTop · V3</h2>
+      <p>Professional light and dark redesign with booking popup, date and time pickers, and phone layouts.</p>
+      <span class="go">Open demo →</span>
+    </a>
+  </div>
+</main>
+</body>
+</html>
