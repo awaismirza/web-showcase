@@ -243,7 +243,7 @@ class Component extends DCLogic {
     return { page, service: page === 'service' ? (parts[1] || 'airport') : 'airport' };
   }
   componentDidMount() {
-    this.onHash = () => { this.setState(this.parse(location.hash)); window.scrollTo(0, 0); };
+    this.onHash = () => { if (location.hash && location.hash.indexOf('#/') !== 0) return; this.setState(this.parse(location.hash)); window.scrollTo(0, 0); };
     window.addEventListener('hashchange', this.onHash);
     this.onLink = (e) => {
       if (e.defaultPrevented || e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
